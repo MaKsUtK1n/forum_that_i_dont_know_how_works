@@ -1,0 +1,183 @@
+<head>
+    <title>Undefined</title>
+    <link rel="shortcut icon" type="image/x-icon" href="https://commonwealth-uploads.s3.us-east-2.amazonaws.com/3a051b60-788f-4a45-ae33-0f7bb1bb22e4.1632888838186"/>
+    <style>
+        @import url('https://fonts.cdnfonts.com/css/born2bsporty-fs');
+.bodyDiv {
+    font-size: 50%;
+    animation: LabelDivsEffect 0.05s ease infinite;
+    text-decoration: none;
+    text-align: center;
+    color: rgba(125,225,125,0.75);
+}
+
+body {
+    background: #0F0F0F;
+    color: rgba(125,225,125,0.75);
+    text-shadow: 0 0 5px rgb(84, 177, 84), 0 0 20px rgb(122, 255, 122);
+    font-size: 4em;
+    font-family: 'Born2bSporty FS', sans-serif;
+}
+
+
+@keyframes LabelDivsEffect {
+    1% {opacity: 0.7;}
+    100% { opacity: 1;}
+}
+
+
+.Label {
+    background: #0F140F;
+    width: 100%;
+    height: 5%;
+    align-items: center;
+    justify-content: start;
+}
+
+#LabelA {
+    font-size: 50%;
+    animation: LabelDivsEffect 0.05s ease infinite;
+    text-decoration: none;
+    color: rgba(125,225,125,0.75);  
+    float: left;
+    margin-left: 5%;
+    margin-right: 10%;
+}
+
+.LabelDiv {
+    font-size: 50%;
+    animation: LabelDivsEffect 0.05s ease infinite;
+    text-decoration: none;
+    color: rgba(125,225,125,0.75);  
+    float: left;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+
+.LabelDiv:hover {
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+
+#LabelA:hover {
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+
+
+body::-webkit-scrollbar {
+    border-radius: 100px;
+    width: 10px;
+    background-color: rgb(61, 129, 61);
+}
+
+body::-webkit-scrollbar-thumb{
+    background-color: rgb(109, 226, 109);
+    border-radius: 10px;
+}
+
+button {
+    float: left;
+    margin-left: 16%;
+    width: 15%;
+    height: 5%;
+    border: 2px solid rgba(75, 255, 75, 0.75);
+    background-color: transparent;
+    font-family: 'Born2bSporty FS', sans-serif;
+    cursor: pointer;
+    color: rgba(131, 236, 131, 0.75);  
+    text-shadow: 0 0 5px rgb(122, 255, 122), 0 0 25px rgb(122, 255, 122);
+    font-size: 100%;
+    transition: 0.5s all;
+}
+button:hover {
+    border: 2px solid rgb(122, 168, 255);
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+
+input::placeholder {
+    color: rgba(131, 236, 131, 0.75);
+    text-shadow: 0 0 5px rgb(122, 255, 122), 0 0 25px rgb(122, 255, 122);
+}
+
+input {
+    outline: none;
+    width: 30%;
+    height: 5%;
+    font-size: 100%;
+    background-color: #0F0F0F;
+    text-shadow: 0 0 5px rgb(122, 255, 122), 0 0 25px rgb(122, 255, 122);
+    border-left: none;
+    color: rgba(131, 236, 131, 0.75);  
+    border-top: none;
+    border-right: none;
+    border-bottom: 2px solid rgb(65, 190, 65);
+    transition: 0.5s all;
+    font-family: 'Born2bSporty FS', sans-serif;
+}
+input:hover {
+    border-bottom: 2px solid rgb(122, 168, 255);
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+select {
+    float: left;
+    outline: none;
+    width: 15%;
+    height: 5%;
+    border: 2px solid rgba(75, 255, 75, 0.75);
+    background-color: transparent;
+    font-family: 'Born2bSporty FS', sans-serif;
+    cursor: pointer;
+    color: rgba(131, 236, 131, 0.75);  
+    text-shadow: 0 0 5px rgb(122, 255, 122), 0 0 25px rgb(122, 255, 122);
+    font-size: 100%;
+    transition: 0.5s all;
+    appearance: none;
+}
+
+select:hover {
+    border: 2px solid rgb(122, 168, 255);
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+option {
+    background-color: #0F0F0F;
+    text-align: center;
+}
+option:hover {
+    border: 2px solid rgb(122, 168, 255);
+    text-shadow: 0 0 5px rgb(124, 122, 255), 0 0 40px rgb(122, 168, 255);
+}
+#shit {
+    padding-left: 35%;
+}
+
+input:hover::placeholder
+
+    </style>
+</head>
+<body>
+    <div class="Label">
+        <a id="LabelA" href="/">Undefined</a>
+        <a class="LabelDiv" href="/chat">Chat</a>
+        <a class="LabelDiv" href="/threads">Threads</a>   
+        <a class="LabelDiv" href="/archive">Archive</a>   
+    </div>
+    
+    <div class="bodyDiv">
+        <br> <br> <br> <br> <br> <br> <br> <br>
+        Enter Issue question
+        <br><br>
+        <form action="">
+            <input type="text" required name="question" placeholder="Enter issue question" minlength="10" maxlength="256"> 
+            <br> <br>
+            <div id="shit">
+            <select name="thread" required >
+                %OPTIONS%
+            </select>
+            <button type="submit">Submit</button>
+        </div>
+            
+            
+    </form>
+    
+    </div>
+</body>
